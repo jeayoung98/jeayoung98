@@ -65,3 +65,7 @@
   <a href="https://github.com/jeayoung98/SpringStudy">Spring</a> &nbsp; / &nbsp;
   <a href="https://solved.ac/jeayoung98">Solved.ac</a>
 </p>
+
+<p align="center">
+  <a href="https://solved.ac/jeayoung98"><img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=jeayoung98" width="320" alt="jeayoung98의 solved.ac 티어" /></a>
+</p>
